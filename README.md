@@ -10,9 +10,7 @@ HTML e JavaScript, con jQuery 1.3.2 preso dal CDN di Google.
 - **Nel browser**: basta aprire `index.html`, senza server né installazioni. La connessione a internet serve
   solo a scaricare jQuery, usato dalla parte INPUT OUTPUT.
 - **Con GitHub Pages**: `index.html` è nella radice, quindi basta pubblicare il branch `main`, cartella `/`, da
-  Settings → Pages. La pagina però carica jQuery da `http://ajax.googleapis.com/...` e GitHub Pages la serve in
-  https: il browser blocca uno script in http dentro una pagina https, quindi lì la parte INPUT OUTPUT non
-  funziona finché quell'indirizzo non diventa `https://`. MAKE YOUR FORM non usa jQuery e funziona comunque.
+  Settings → Pages.
 
 ## Make Your Form
 
