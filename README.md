@@ -1,5 +1,7 @@
 # write-html
 
+Italiano · [English](README.en.md)
+
 "Make Your Form" è una pagina web fatta all'università nel 2019: costruisce un form HTML un pezzo alla volta,
 lo mostra mentre cresce e alla fine ne dà il codice completo. Una seconda parte crea al volo una piccola pagina
 con campi di input e di output e uno script JavaScript che li collega. Tutto sta in un file, `index.html`, in
